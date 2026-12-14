@@ -1,0 +1,753 @@
+[
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 134,
+    "end": 143,
+    "labels": [
+      "thm:support-criterion"
+    ],
+    "caption": "All assignments on a fixed support",
+    "refs": [
+      "eq:support-harmonic"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "f58bf34adbce07707b41d27964b331c98a7a9a84d7df6f90ebe40e470232de21"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 166,
+    "end": 181,
+    "labels": [
+      "thm:criterion",
+      "eq:expected-budget",
+      "eq:criterion",
+      "eq:eta-abel"
+    ],
+    "caption": "Exact random prime-truncation defect",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 4,
+    "number": "Theorem 1.2",
+    "sha256": "d275106406b7b35322907b9d6bfe4cee3f084e5bafe4a8ac88ba0e5f3607b82a"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 193,
+    "end": 200,
+    "labels": [
+      "thm:instability"
+    ],
+    "caption": "Instability around an arbitrary fixed source",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 4,
+    "number": "Theorem 1.3",
+    "sha256": "1ce5c24297a26284345c582c537584ff93d8af218d47b6b062f49f45b160172e"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 227,
+    "end": 245,
+    "labels": [
+      "thm:critical-summary",
+      "eq:curve-products",
+      "eq:all-binary-products"
+    ],
+    "caption": "Critical support classes and a rectangular threshold",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 5,
+    "number": "Theorem 1.4",
+    "sha256": "fd9d8c99803c661f368db965faf99aebe54556e8079cca15a59a90dfc1eec720"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 304,
+    "end": 311,
+    "labels": [
+      "lem:abel",
+      "eq:abel"
+    ],
+    "caption": "Abel identity",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 8,
+    "number": "Lemma 2.1",
+    "sha256": "3c3828fd8661c435570cc80e4e762b40133228fc0df1c587982f955815dd67e4"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 316,
+    "end": 318,
+    "labels": [
+      "prop:half"
+    ],
+    "caption": "A sufficient deterministic budget",
+    "refs": [
+      "eq:finite-quad-product"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 8,
+    "number": "Proposition 2.2",
+    "sha256": "66aab111b7ccb441d71edbbf99a1bab00adae00294059be1765b8ed51427b1f1"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 340,
+    "end": 345,
+    "labels": [
+      "lem:coverage-half",
+      "eq:coverage-half"
+    ],
+    "caption": "A finite coverage comparison",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 9,
+    "number": "Lemma 3.1",
+    "sha256": "385d6bba198e206b07793b1842e78fd32b362e22cd43cd52228967588e80ef5a"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 351,
+    "end": 360,
+    "labels": [
+      "lem:diagonal-coverage",
+      "eq:diagonal-coverage",
+      "eq:diagonal-log-coverage"
+    ],
+    "caption": "Moving the cutoff to the sample length",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 9,
+    "number": "Lemma 3.2",
+    "sha256": "20aba2d7b3edb3884fdbad375cfd029e1cc401330c92473af773855a5d64eecc"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 402,
+    "end": 408,
+    "labels": [
+      "prop:bad-subset"
+    ],
+    "caption": "A bad subset of arbitrarily small harmonic cost",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 11,
+    "number": "Proposition 3.3",
+    "sha256": "4fdf5c7816cb8ef5921e46e7b3deb764092340ea7e7c471fa21e7e9f1b62634d"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 525,
+    "end": 531,
+    "labels": [
+      "cor:vanishing"
+    ],
+    "caption": "Vanishing activation probabilities",
+    "refs": [
+      "eq:expected-budget"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 14,
+    "number": "Corollary 5.1",
+    "sha256": "040d83d317812c83411fa17293c27c1f50fb4e233e9689033be27d8df9ce2a92"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 557,
+    "end": 565,
+    "labels": [
+      "thm:local-law",
+      "eq:empirical-law"
+    ],
+    "caption": "Quenched empirical local law",
+    "refs": [
+      "cor:vanishing"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 14,
+    "number": "Theorem 5.2",
+    "sha256": "23a1e4611319fa19834818532a26da8e886965e622e7cbac3ba37adaa285410f"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 614,
+    "end": 620,
+    "labels": [
+      "cor:source-transfer"
+    ],
+    "caption": "Transfer of progressionwise cancellation",
+    "refs": [
+      "thm:local-law"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 16,
+    "number": "Corollary 5.3",
+    "sha256": "67549b56b2aea89db87f96e196fe3846277fc5f2a8e4c4cb010ebe61f330f59b"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 635,
+    "end": 641,
+    "labels": [
+      "prop:coordinate-cost"
+    ],
+    "caption": "The exact coordinatewise requirement",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 16,
+    "number": "Proposition 6.1",
+    "sha256": "1652e83cdc7bc1b28b0cd29a0846f48676d0af7b52c839c4ac5889955760e0e9"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 654,
+    "end": 662,
+    "labels": [
+      "thm:late-supports",
+      "eq:rich-budgets",
+      "eq:rich-influences"
+    ],
+    "caption": "Rich supports with summable observation influences",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 17,
+    "number": "Theorem 6.2",
+    "sha256": "39240eeef89a9265eff72114b141de4839ea4042251063fb81827cfe48a0e74c"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 688,
+    "end": 695,
+    "labels": [
+      "cor:rich-stability",
+      "eq:rich-uniform-tail"
+    ],
+    "caption": "The full cube of assignments is stable",
+    "refs": [
+      "thm:late-supports"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 18,
+    "number": "Corollary 6.3",
+    "sha256": "6dd911c24b1440d1d3e9ba74d87fcc14542a6d8d3904134940d4d463f4377d22"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 701,
+    "end": 703,
+    "labels": [
+      "cor:rich-balanced"
+    ],
+    "caption": "Three balanced traces with a prescribed negative sign",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 18,
+    "number": "Corollary 6.4",
+    "sha256": "511f677138f604274f1e1ec4d60a22e1b8fe3149b52b7bc07a2c396f7e024337"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 723,
+    "end": 729,
+    "labels": [
+      "lem:ordinary-reservoir",
+      "eq:half-reservoir"
+    ],
+    "caption": "Half of the sample has an affordable private pivot",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 19,
+    "number": "Lemma 7.1",
+    "sha256": "c97be16a446828df1c2f66ef5a56428ecfa2deb5e23af54c6fd4f503ba36f0dc"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 752,
+    "end": 763,
+    "labels": [
+      "lem:programming",
+      "eq:two-branches"
+    ],
+    "caption": "Weighted programming by private primes",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 19,
+    "number": "Lemma 7.2",
+    "sha256": "d6b597ee9c5d0ed7a560efe1abf1c245c606978815b3fb83cc2038343acaf28f"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 802,
+    "end": 818,
+    "labels": [
+      "prop:near-one",
+      "eq:near-one-osc",
+      "eq:integer-mean"
+    ],
+    "caption": "A quantitative near-constant example",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 20,
+    "number": "Proposition 7.3",
+    "sha256": "0308d67f6a5a74716641e9acf387040a1722d58d3830947a656b0bd84a5376ea"
+  },
+  {
+    "env": "inputthm",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 897,
+    "end": 904,
+    "labels": [
+      "input:sieve",
+      "eq:merikoski-input"
+    ],
+    "caption": "Merikoski's linear-sieve bound",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 22,
+    "number": "Published input 8.1",
+    "sha256": "da6ad4ae04f723830b4df17abf33c5b66d0771e327de11254ec6087879a109f8"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 919,
+    "end": 924,
+    "labels": [
+      "lem:power-population",
+      "eq:power-population"
+    ],
+    "caption": "A parameterized dyadic population",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 23,
+    "number": "Lemma 8.2",
+    "sha256": "af2455a014d98a2de5fb24e3d6c5278a4b2e7ba67df3fe216312d31327ce685b"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 937,
+    "end": 950,
+    "labels": [
+      "lem:log-reservoir",
+      "eq:log-mass-budget"
+    ],
+    "caption": "Parameterized mass--privacy--budget transfer",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 23,
+    "number": "Lemma 8.3",
+    "sha256": "9006d47df4b7833999017f1d2bc92b0954d86a11c85bb377e4da1392153d0e41"
+  },
+  {
+    "env": "inputthm",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1004,
+    "end": 1012,
+    "labels": [
+      "input:pascadi",
+      "eq:pascadi-mass"
+    ],
+    "caption": "Weighted mass beyond Pascadi's cutoff",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 24,
+    "number": "Published input 8.4",
+    "sha256": "03a5655da5352240eeeccdd224b286ee0b2ad8f6f771af44cf066eb3c4214ff3"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1015,
+    "end": 1020,
+    "labels": [
+      "lem:pascadi-population"
+    ],
+    "caption": "A positive population at every large dyadic scale",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 25,
+    "number": "Lemma 8.5",
+    "sha256": "09a77c4c7e45587cb2637759165b5367f6727b599433994c06fe06628cacfbd6"
+  },
+  {
+    "env": "inputthm",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1050,
+    "end": 1057,
+    "labels": [
+      "input:gm",
+      "eq:gm-mass"
+    ],
+    "caption": "Weighted mass from Grimmelt--Merikoski and Merikoski",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 25,
+    "number": "Published input 8.6",
+    "sha256": "be96982a5b3611dad983ac039ab43be88012e8eeeb3c38c3dcf766f93aed8918"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1083,
+    "end": 1089,
+    "labels": [
+      "lem:gm-population"
+    ],
+    "caption": "Population below $1.312$",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 26,
+    "number": "Lemma 8.7",
+    "sha256": "ee0e1a82d73ff1a4f4d6b2a59bd6294b4486fc934bb037f44f791b3fa3b3ab99"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1109,
+    "end": 1116,
+    "labels": [
+      "thm:independent-failure"
+    ],
+    "caption": "Fair choices can retain logarithmic instability",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 27,
+    "number": "Theorem 9.1",
+    "sha256": "348ff20f5b0ce51e04ef482450686e8bf6049b286d7ff92c2c57aee97ebb17e6"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1159,
+    "end": 1168,
+    "labels": [
+      "thm:separation"
+    ],
+    "caption": "One support, three ordinary divergences",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 28,
+    "number": "Theorem 10.1",
+    "sha256": "41cf41945d33d6fd7bb7c09b5e1999cf53aecd84c5002dcc596fc00789f218bf"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1274,
+    "end": 1276,
+    "labels": [
+      "prop:affine"
+    ],
+    "caption": "Harmonic changes preserve the full affine property",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 31,
+    "number": "Proposition 11.1",
+    "sha256": "171ecd689060ee8bca8c72d9b7b2af05f40ff1d80dd6a65a95bf9da759b6bd71"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1288,
+    "end": 1290,
+    "labels": [
+      "cor:normal-no-mean"
+    ],
+    "caption": "Affine normality does not ensure a quadratic mean",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 32,
+    "number": "Corollary 11.2",
+    "sha256": "5b4ff34cc83a7bf57c15c2c33758351fe40e13b2f9ec00dfcf5e1ccaebb56a25"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1308,
+    "end": 1324,
+    "labels": [
+      "thm:rectangles",
+      "eq:rect-osc",
+      "eq:thin-product-limits",
+      "eq:square-product"
+    ],
+    "caption": "One perturbation, three thin-rectangle instabilities",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 32,
+    "number": "Theorem 12.1",
+    "sha256": "772319881d4f6f32a9743059a15e33a865d5f1b7a6732263f09cf52e751a1a81"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1335,
+    "end": 1346,
+    "labels": [
+      "lem:rectangle-incidence",
+      "eq:anisotropic",
+      "eq:interpolation"
+    ],
+    "caption": "Rectangle incidence",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 33,
+    "number": "Lemma 12.2",
+    "sha256": "3a2088d2212c8d5387ea11de6d9eeb68ea0170aad5699183b1fb4d4941a60a8d"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1394,
+    "end": 1399,
+    "labels": [
+      "lem:rectangle-reservoir",
+      "eq:rectangle-half"
+    ],
+    "caption": "Large-prime mass on a thin rectangle",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 34,
+    "number": "Lemma 12.3",
+    "sha256": "37a122bbd08638cb59ae43193ec00967b5c9d7f97db7e0d872f18573e54c9188"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1440,
+    "end": 1442,
+    "labels": [
+      "lem:directions"
+    ],
+    "caption": "The primitive-direction quotient",
+    "refs": [
+      "eq:rectangle-reservoir"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 35,
+    "number": "Lemma 12.4",
+    "sha256": "33fea6369a5a50fd11acacd50f11342e6d7e199d7ce1f231025e90cfe850839f"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1537,
+    "end": 1549,
+    "labels": [
+      "lem:sieve-denominator",
+      "eq:sieve-denominator",
+      "eq:singularity-sums"
+    ],
+    "caption": "A denominator uniform in the cofactor",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 37,
+    "number": "Lemma 13.1",
+    "sha256": "a784004877e17dd0462f3aec13f775ebc50a070d8087cc7843b530dcfb7bb9a5"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1573,
+    "end": 1590,
+    "labels": [
+      "prop:curve-sieve",
+      "eq:curve-sieve",
+      "eq:interval-sieve"
+    ],
+    "caption": "One-variable upper sieve",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 38,
+    "number": "Proposition 13.2",
+    "sha256": "b2acfab2084339e98141b9e8777a345540c57d118679f7a473d47e1da60583bb"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1620,
+    "end": 1633,
+    "labels": [
+      "prop:rectangle-sieve",
+      "eq:rectangle-sieve"
+    ],
+    "caption": "A rectangular upper sieve with a free cutoff",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 39,
+    "number": "Proposition 13.3",
+    "sha256": "9f12f35bce6dfac143efd0941d46b6fd9f384e33968ab0960ffcdf15a2b383f6"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1686,
+    "end": 1692,
+    "labels": [
+      "thm:critical-curves",
+      "eq:critical-curve-tail"
+    ],
+    "caption": "Critical counting on curves",
+    "refs": [
+      "eq:curve-products"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 41,
+    "number": "Theorem 14.1",
+    "sha256": "8f2456931c20c62b8c4df0e1ba478b9d6a80b55c676906fc563119cc340427bf"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1769,
+    "end": 1775,
+    "labels": [
+      "thm:critical-rectangles",
+      "eq:critical-rectangle-tail"
+    ],
+    "caption": "Critical counting on power rectangles",
+    "refs": [
+      "eq:all-binary-products"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 43,
+    "number": "Theorem 14.2",
+    "sha256": "5890dea8ad4c94f9b79b0428103589e20f358bcd2c46d52c130a492c4f5d6102"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1818,
+    "end": 1824,
+    "labels": [
+      "thm:almost-square"
+    ],
+    "caption": "Almost-square rectangles in exponent",
+    "refs": [
+      "eq:all-binary-products"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 44,
+    "number": "Theorem 14.3",
+    "sha256": "15f2d23d73dd53171646a559cf67b95cf2729631402d5779ba180c558651e1e7"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1845,
+    "end": 1852,
+    "labels": [
+      "thm:angular-instability"
+    ],
+    "caption": "Instability above the rectangular critical exponent",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 45,
+    "number": "Theorem 15.1",
+    "sha256": "8e0f3608ea0ad19901771a84f695817cbb0ab63d52cb7fe51b48de7293ba99ed"
+  },
+  {
+    "env": "inputthm",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1855,
+    "end": 1861,
+    "labels": [
+      "input:harman-lewis"
+    ],
+    "caption": "Harman--Lewis",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 45,
+    "number": "Published input 15.2",
+    "sha256": "d8f9566747b9ca3ad7d3d46ca7502ed448f107f0d576ae682076639bea636d78"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 1980,
+    "end": 1982,
+    "labels": [
+      "cor:power-square-separation"
+    ],
+    "caption": "Square means can coexist with power-rectangle divergence",
+    "refs": [
+      "thm:angular-instability"
+    ],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 48,
+    "number": "Corollary 15.3",
+    "sha256": "abacda4e42e93488ccf3282c19d73c2afc8d7e17c0f7010e36e8571150bb771b"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 2031,
+    "end": 2045,
+    "labels": [
+      "thm:all-windows",
+      "eq:all-window-tail",
+      "eq:all-window-means"
+    ],
+    "caption": "Uniform local stability",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 50,
+    "number": "Theorem A.1",
+    "sha256": "367c326c96fe78286edf28d7699de1aff441f2d9e8d0e29bde5d9d603ad7fdd4"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 2086,
+    "end": 2093,
+    "labels": [
+      "thm:typical-windows",
+      "eq:typical-window-means"
+    ],
+    "caption": "Typical windows uniformly over assignments",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 51,
+    "number": "Theorem A.2",
+    "sha256": "1b733d15b5bd27c397d98bc341638c53adce62e2caa5114802b317b6e046a170"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+    "start": 2112,
+    "end": 2123,
+    "labels": [
+      "thm:exceptional-windows",
+      "eq:positive-blocks"
+    ],
+    "caption": "A computable source with long joint positive blocks",
+    "refs": [],
+    "pdf": "prime_perturbations_polynomial_observations_en.pdf",
+    "page": 52,
+    "number": "Theorem A.3",
+    "sha256": "28ac8ca2e1c94dd91e56a5fc8b0a06844cd3deff31e98ff35e988a3ec7e9ec34"
+  }
+]

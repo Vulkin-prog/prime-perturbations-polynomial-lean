@@ -1,0 +1,25 @@
+{
+  "id": 23018445,
+  "title": "Prime perturbations of polynomial observations: instability and incidence criteria",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23018445",
+  "conceptdoi": "10.5281/zenodo.22960069",
+  "publication_date": "2026-09-28",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "prime_perturbations_polynomial_observations_en.pdf",
+      "url": "https://zenodo.org/api/records/23018445/files/prime_perturbations_polynomial_observations_en.pdf/content",
+      "size": 532931,
+      "checksum": "md5:3149f116a907bb1118cfdfe17f66241a",
+      "sha256": "b8f922195a3e77a3d96552f696256998aabd9479662e86021389122483eaa9b4"
+    },
+    {
+      "filename": "P4_PUBLICATION_SOURCES_EDITION_REVISEE_2026-09-28.zip",
+      "url": "https://zenodo.org/api/records/23018445/files/P4_PUBLICATION_SOURCES_EDITION_REVISEE_2026-09-28.zip/content",
+      "size": 681221,
+      "checksum": "md5:87dea42415172b57ffa83efd0b2da08b",
+      "sha256": "1bc56e92b8eec8e294c14d9c4e7a778cc030f13bd1a6abe05a89528505522735"
+    }
+  ]
+}
