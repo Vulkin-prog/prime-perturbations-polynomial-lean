@@ -1,0 +1,24 @@
+{
+  "lean": "v4.37.0",
+  "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+  "scope": "Local library build, source and axiom checks. No submission or registry claim.",
+  "audited": 15,
+  "counts": {
+    "theorem": 11,
+    "def": 4
+  },
+  "source_checks": {
+    "schema_version": 1,
+    "module_required": true,
+    "maximum_lines": 10000,
+    "files_checked": 1
+  },
+  "sha256": {
+    "PrimePerturbations.lean": "474a330dfd7537ec9979d5f84fa69b175d83a7594f31822b429bb93cabb2dc7c",
+    "docs/axioms.json": "c9a788ed2a6138f0900d42c3f7e443472f3020e1f7ef7d3a10c8153c93aa4246",
+    "lake-manifest.json": "1b83039e1003e0f7f189392ce6f44f99509a3fd3c0ce3cf46d43d91d2fba59db",
+    "lakefile.toml": "67e1372e2bb6c94bc7c0dce654878f301d1debead49debea7b3866580ea917f9",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "scripts/axioms.py": "82a1570b02d123b0f45a9388141392b279d89e684d6fa07bbee83025bedac1fa"
+  }
+}

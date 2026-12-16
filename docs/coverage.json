@@ -1,0 +1,15 @@
+{
+  "paper": 23018445,
+  "entry": "Lemma 2.1",
+  "tex": "prime_perturbations_publication/prime_perturbations_polynomial_observations_en.tex",
+  "start": 304,
+  "end": 311,
+  "statement_sha256": "3c3828fd8661c435570cc80e4e762b40133228fc0df1c587982f955815dd67e4",
+  "status": "strengthened",
+  "declarations": [
+    "PrimePerturbations.abel_identity",
+    "PrimePerturbations.coefficients",
+    "PrimePerturbations.weighted_limit",
+    "PrimePerturbations.logarithmic_limit"
+  ]
+}

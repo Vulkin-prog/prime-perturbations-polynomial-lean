@@ -1,0 +1,137 @@
+{
+  "PrimePerturbations.abel_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.abel_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.abel_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "def"
+  },
+  "PrimePerturbations.coefficients": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.logarithmic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "def"
+  },
+  "PrimePerturbations.logarithmic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "def"
+  },
+  "PrimePerturbations.mass_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.mass_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.mass_tendsto": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.scale_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "def"
+  },
+  "PrimePerturbations.weight_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  },
+  "PrimePerturbations.weighted_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimePerturbations.lean",
+    "kind": "theorem"
+  }
+}
